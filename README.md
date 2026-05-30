@@ -20,16 +20,6 @@ A Go CLI toolkit for Helm and Helmfile workflows — validation, diffing, and re
 
 ---
 
-## In progress
-
-- Velero backup to Cloudflare R2
-- OpenBao + External Secrets Operator
-- Container registry (Zot)
-- CI pipeline (Woodpecker CI)
-- Portfolio site — deployed on this infrastructure
-
----
-
 ## Tech I work with
 
 | Area | Tools |
