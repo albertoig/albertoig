@@ -10,19 +10,13 @@ Currently building a production-grade homelab that serves as a personal Internal
 
 ### [homelab](https://github.com/albertoig/homelab)
 
-A self-hosted Kubernetes platform running on bare metal K3s, built with the same standards I apply at work.
+A self-hosted Kubernetes platform on bare metal K3s — full stack from provisioning to observability, GitOps delivery, SSO, and secrets management. Built with the same standards I apply at work.
 
-**Infrastructure layer**
-K3s · Ansible · MetalLB · Traefik · cert-manager · external-dns · Longhorn · Cloudflare
+K3s · Ansible · ArgoCD · Authentik · SOPS · OpenBao · Kyverno · Prometheus · Grafana · Loki · Tempo · Helmfile · Renovate
 
-**Platform layer**
-Authentik (SSO) · ArgoCD (GitOps) · SOPS (secrets at rest) · OpenBao (runtime secrets) · Kyverno (policy enforcement) · CloudNativePG (database operator)
+### [helmkit](https://github.com/albertoig/helmkit)
 
-**Observability layer**
-Prometheus · Grafana · Loki · Tempo · Pyroscope · Grafana Alloy (OpenTelemetry)
-
-**Engineering practices**
-Helmfile staged deployments · Semantic release · Renovate (automated dependency updates) · Conventional commits · Pre-commit hooks · GitHub Actions CI · ADR documentation
+A Go CLI toolkit for Helm and Helmfile workflows — validation, diffing, and release automation utilities.
 
 ---
 
